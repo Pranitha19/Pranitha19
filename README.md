@@ -1,10 +1,19 @@
-<h1 align="center">Hi, I'm Pranitha Avula 👋</h1><p align="center">
-  <strong>Software Engineer | Backend Development | Full-Stack Engineering</strong>
-</p><p align="center">
-  <a href="https://www.linkedin.com/in/pranitha-avula/">LinkedIn</a> ·
-  <a href="mailto:avulapranitha123@gmail.com">Email</a> ·
-  <a href="https://github.com/Pranitha19">GitHub</a>
-</p>About Me
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="https://github.com/Pranitha19.png" width="160" alt="Pranitha Avula GitHub profile picture" />
+    </td>
+    <td valign="middle">
+      <h1>Hi, I'm Pranitha Avula 👋</h1>
+      <strong>Software Engineer | Backend Development | Full-Stack Engineering</strong>
+      <p>
+        <a href="https://www.linkedin.com/in/pranitha-avula/">LinkedIn</a> ·
+        <a href="mailto:avulapranitha123@gmail.com">Email</a> ·
+        <a href="https://github.com/Pranitha19">GitHub</a>
+      </p>
+    </td>
+  </tr>
+</table>About Me
 I'm a Software Engineer who enjoys building reliable backend services and customer-facing features. My professional experience spans grocery e-commerce, subscription billing, and financial services, with work involving checkout, order fulfillment, payment processing, refunds, and account management.
 
 My primary focus is backend development with Java, Spring Boot, REST APIs, and SQL, along with experience contributing to applications built with C#, ASP.NET Core, Python, React, and TypeScript. I have worked across the software development lifecycle—from understanding requirements and implementing features to automated testing, CI/CD, production monitoring, and troubleshooting.
