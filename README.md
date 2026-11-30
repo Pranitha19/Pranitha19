@@ -2,7 +2,7 @@
 
 ### 💻 Software Engineer | Java • Spring Boot • Microservices • Kafka • AWS
 
-I'm a **Fullstack Software Engineer with 3 years of professional experience** building and maintaining enterprise backend applications using **Java, Spring Boot, Microservices, REST APIs, Apache Kafka, and relational databases**.
+I'm a **Fullstack Software Engineer with 4+ years of professional experience** building and maintaining enterprise backend applications using **Java, Spring Boot, Microservices, REST APIs, Apache Kafka, and relational databases**.
 
 My professional experience includes developing production microservices, performing **Java and Spring Boot version migrations**, refactoring deprecated code, building REST APIs, improving backend reliability and performance, resolving production issues, and developing automated tests with **JUnit**.
 
@@ -10,7 +10,7 @@ My professional experience includes developing production microservices, perform
 
 ## 👩‍💻 About Me
 
-- 💻 **4 years of professional Software Engineering experience**
+- 💻 **4+ years of professional Software Engineering experience**
 - ☕ Experienced in **Java, Spring Boot, Spring MVC, Spring Security, and Microservices**
 - 🔗 Built and maintained **REST APIs** for enterprise backend applications
 - ⚡ Worked with **Apache Kafka** for asynchronous and event-driven processing
