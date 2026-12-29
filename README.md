@@ -34,6 +34,7 @@ I use AI-assisted development tools thoughtfully—for boilerplate, exploration,
 
 ## Featured Projects
 
+- **[Asset Inspection Hub](https://github.com/Pranitha19/asset-inspection-hub)** — A recent portfolio project I built with Python (FastAPI) and React with TypeScript to track assets, inspections, and findings, with document uploads that can be stored locally or in Google Cloud Storage.
 - **[YardPro](https://github.com/Pranitha19/YardProProject)** — PHP/MySQL MVC service-booking application with user, employee, and admin workflows, service-center search, slot availability, booking management, and profile updates.
 - **[AWS Campus Events](https://github.com/Pranitha19/AWSProject)** — Serverless event registration application with a React frontend, Amazon Cognito authentication flow, API Gateway, Lambda functions, DynamoDB tables, and transactional slot decrement during registration.
 - **[Hadoop Letter Count MapReduce](https://github.com/Pranitha19/hadoop-letter-count-mapreduce)** — Hadoop MapReduce project demonstrating distributed text processing, job execution, and output verification.
